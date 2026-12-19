@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.20
+- **Updated for the latest Rocket League patch** — bumped the `dank/rlapi` dependency to v0.1.32 (game build `261215.33795.537503`) so logins don't fail with "version mismatch" after the game update.
+
 ## 0.2.19
 - **Updated for the latest Rocket League patch** — bumped the `dank/rlapi` dependency to v0.1.31 (game build `261208.8323.537086`) so logins don't fail with "version mismatch" after the game update.
 
